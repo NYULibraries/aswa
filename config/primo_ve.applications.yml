@@ -7,6 +7,10 @@ applications:
     url: 'https://search.library.nyu.edu/'
     expected_status: 302
     expected_location: 'mng/login'
+  - name: primo-ve-search-abudhabi
+    url: 'https://search.abudhabi.library.nyu.edu/'
+    expected_status: 302
+    expected_location: 'mng/login'
   - name: primo-ve-search-file
     url: 'https://search.library.nyu.edu/primaws/rest/pub/cslFiles/vid/01NYU_INST:NYU'
     expected_status: 200
@@ -19,6 +23,10 @@ applications:
     url: 'https://search.library.nyu.edu/discovery/search?vid=01NYU_INST:NYU'
     expected_status: 200
     expected_content: 'src="lib/bundle.js?version=9ad907d55e"'
+  - name: primo-ve-search-shanghai
+    url: 'https://search.shanghai.library.nyu.edu/'
+    expected_status: 302
+    expected_location: 'mng/login'
   - name: primo-nui-sandbox
     url: 'https://nyu-psb.primo.exlibrisgroup.com/discovery/search?vid=01NYU_INST:NYU'
     expected_status: 200
