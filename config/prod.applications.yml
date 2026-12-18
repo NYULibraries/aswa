@@ -1,4 +1,8 @@
 applications:
+  - name: arch
+    url: 'https://arch.library.nyu.edu/'
+    expected_status: 301
+    expected_location: 'https://persistent.library.nyu.edu'
   - name: bess
     url: 'https://cdn.library.nyu.edu/bess-vue/app.min.js'
     expected_status: 200
@@ -34,10 +38,18 @@ applications:
     url: 'http://library.nyu.edu/'
     expected_status: 301
     expected_location: 'https://library.nyu.edu/'
+  - name: login
+    url: 'https://login.library.nyu.edu/ezproxy?url=https://library.nyu.edu/'
+    expected_status: 302
+    expected_location: 'https://proxy.library.nyu.edu/login?url=https://library.nyu.edu/'
   - name: marli
     url: 'https://marli.library.nyu.edu/'
     expected_status: 302
     expected_location: 'https://library.nyu.edu/services/borrowing/from-non-nyu-libraries/marli/'
+  - name: proxy
+    url: 'https://proxy.library.nyu.edu/login?url=https://library.nyu.edu/'
+    expected_status: 302
+    expected_location: 'https://go.openathens.net/redirector/nyu.edu?url=https://library.nyu.edu/'
   - name: pushtocite
     url: 'https://cite.library.nyu.edu/'
     expected_status: 404
